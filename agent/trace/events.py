@@ -15,7 +15,7 @@ EventType = Literal[
     "termination",
 ]
 
-# boundary_event.category 的取值，对应机试题列出的 10 类边界场景
+# boundary_event.category 的取值，对应 10 类边界场景
 BoundaryCategory = Literal[
     "tool_failure",
     "tool_timeout",
